@@ -1,0 +1,97 @@
+CustomerNumber,CustomerName,MeterNumber,ServiceType,Date,Value
+12345678,Ahmed Ben ali,MET-001,electricity,01/02/2026,12.5
+12345678,Ahmed Ben ali,MET-001,gas,01/02/2026,22.4
+87654321,Samir Brahimi,MET-002,electricity,01/02/2026,10.2
+87654321,Samir Brahimi,MET-002,gas,01/02/2026,18.5
+55443322,Zinedine Zidane,MET-003,electricity,01/02/2026,15.8
+55443322,Zinedine Zidane,MET-003,gas,01/02/2026,25.1
+99887766,Karim Bazzouri,MET-004,electricity,01/02/2026,9.5
+99887766,Karim Bazzouri,MET-004,gas,01/02/2026,14.2
+12345678,Ahmed Ben ali,MET-001,electricity,02/02/2026,13.1
+12345678,Ahmed Ben ali,MET-001,gas,02/02/2026,21.8
+87654321,Samir Brahimi,MET-002,electricity,02/02/2026,11.0
+87654321,Samir Brahimi,MET-002,gas,02/02/2026,19.2
+55443322,Zinedine Zidane,MET-003,electricity,02/02/2026,14.5
+55443322,Zinedine Zidane,MET-003,gas,02/02/2026,24.8
+99887766,Karim Bazzouri,MET-004,electricity,02/02/2026,10.1
+99887766,Karim Bazzouri,MET-004,gas,02/02/2026,15.1
+12345678,Ahmed Ben ali,MET-001,electricity,03/02/2026,12.8
+12345678,Ahmed Ben ali,MET-001,gas,03/02/2026,23.1
+87654321,Samir Brahimi,MET-002,electricity,03/02/2026,10.5
+87654321,Samir Brahimi,MET-002,gas,03/02/2026,18.9
+55443322,Zinedine Zidane,MET-003,electricity,03/02/2026,16.2
+55443322,Zinedine Zidane,MET-003,gas,03/02/2026,26.5
+99887766,Karim Bazzouri,MET-004,electricity,03/02/2026,9.8
+99887766,Karim Bazzouri,MET-004,gas,03/02/2026,14.8
+12345678,Ahmed Ben ali,MET-001,electricity,04/02/2026,14.2
+12345678,Ahmed Ben ali,MET-001,gas,04/02/2026,20.5
+87654321,Samir Brahimi,MET-002,electricity,04/02/2026,12.1
+87654321,Samir Brahimi,MET-002,gas,04/02/2026,17.2
+55443322,Zinedine Zidane,MET-003,electricity,04/02/2026,15.1
+55443322,Zinedine Zidane,MET-003,gas,04/02/2026,23.9
+99887766,Karim Bazzouri,MET-004,electricity,04/02/2026,11.4
+99887766,Karim Bazzouri,MET-004,gas,04/02/2026,16.1
+12345678,Ahmed Ben ali,MET-001,electricity,05/02/2026,13.8
+12345678,Ahmed Ben ali,MET-001,gas,05/02/2026,22.1
+87654321,Samir Brahimi,MET-002,electricity,05/02/2026,10.9
+87654321,Samir Brahimi,MET-002,gas,05/02/2026,18.4
+55443322,Zinedine Zidane,MET-003,electricity,05/02/2026,14.8
+55443322,Zinedine Zidane,MET-003,gas,05/02/2026,25.4
+99887766,Karim Bazzouri,MET-004,electricity,05/02/2026,10.5
+99887766,Karim Bazzouri,MET-004,gas,05/02/2026,15.2
+12345678,Ahmed Ben ali,MET-001,electricity,01/03/2026,11.5
+12345678,Ahmed Ben ali,MET-001,gas,01/03/2026,18.4
+87654321,Samir Brahimi,MET-002,electricity,01/03/2026,9.2
+87654321,Samir Brahimi,MET-002,gas,01/03/2026,14.5
+55443322,Zinedine Zidane,MET-003,electricity,01/03/2026,13.8
+55443322,Zinedine Zidane,MET-003,gas,01/03/2026,20.1
+99887766,Karim Bazzouri,MET-004,electricity,01/03/2026,8.5
+99887766,Karim Bazzouri,MET-004,gas,01/03/2026,11.2
+12345678,Ahmed Ben ali,MET-001,electricity,02/03/2026,12.4
+12345678,Ahmed Ben ali,MET-001,gas,02/03/2026,17.8
+87654321,Samir Brahimi,MET-002,electricity,02/03/2026,10.1
+87654321,Samir Brahimi,MET-002,gas,02/03/2026,15.2
+55443322,Zinedine Zidane,MET-003,electricity,02/03/2026,14.2
+55443322,Zinedine Zidane,MET-003,gas,02/03/2026,19.8
+99887766,Karim Bazzouri,MET-004,electricity,02/03/2026,9.5
+99887766,Karim Bazzouri,MET-004,gas,02/03/2026,12.5
+12345678,Ahmed Ben ali,MET-001,electricity,10/04/2026,9.8
+12345678,Ahmed Ben ali,MET-001,gas,10/04/2026,10.2
+87654321,Samir Brahimi,MET-002,electricity,10/04/2026,8.5
+87654321,Samir Brahimi,MET-002,gas,10/04/2026,8.9
+55443322,Zinedine Zidane,MET-003,electricity,10/04/2026,11.2
+55443322,Zinedine Zidane,MET-003,gas,10/04/2026,12.4
+99887766,Karim Bazzouri,MET-004,electricity,10/04/2026,7.5
+99887766,Karim Bazzouri,MET-004,gas,10/04/2026,6.8
+12345678,Ahmed Ben ali,MET-001,electricity,11/04/2026,10.4
+12345678,Ahmed Ben ali,MET-001,gas,11/04/2026,9.5
+87654321,Samir Brahimi,MET-002,electricity,11/04/2026,9.1
+87654321,Samir Brahimi,MET-002,gas,11/04/2026,8.1
+55443322,Zinedine Zidane,MET-003,electricity,11/04/2026,12.1
+55443322,Zinedine Zidane,MET-003,gas,11/04/2026,11.5
+99887766,Karim Bazzouri,MET-004,electricity,11/04/2026,8.2
+99887766,Karim Bazzouri,MET-004,gas,11/04/2026,7.2
+12345678,Ahmed Ben ali,MET-001,electricity,12/04/2026,11.2
+12345678,Ahmed Ben ali,MET-001,gas,12/04/2026,8.8
+87654321,Samir Brahimi,MET-002,electricity,12/04/2026,10.2
+87654321,Samir Brahimi,MET-002,gas,12/04/2026,7.5
+55443322,Zinedine Zidane,MET-003,electricity,12/04/2026,13.5
+55443322,Zinedine Zidane,MET-003,gas,12/04/2026,10.1
+99887766,Karim Bazzouri,MET-004,electricity,12/04/2026,9.1
+99887766,Karim Bazzouri,MET-004,gas,12/04/2026,6.5
+12345678,Ahmed Ben ali,MET-001,electricity,13/04/2026,12.5
+12345678,Ahmed Ben ali,MET-001,gas,13/04/2026,7.2
+87654321,Samir Brahimi,MET-002,electricity,13/04/2026,11.2
+87654321,Samir Brahimi,MET-002,gas,13/04/2026,6.1
+55443322,Zinedine Zidane,MET-003,electricity,13/04/2026,14.8
+55443322,Zinedine Zidane,MET-003,gas,13/04/2026,9.5
+99887766,Karim Bazzouri,MET-004,electricity,13/04/2026,10.2
+99887766,Karim Bazzouri,MET-004,gas,13/04/2026,5.8
+12345678,Ahmed Ben ali,MET-001,electricity,14/04/2026,13.8
+12345678,Ahmed Ben ali,MET-001,gas,14/04/2026,6.5
+87654321,Samir Brahimi,MET-002,electricity,14/04/2026,12.4
+87654321,Samir Brahimi,MET-002,gas,14/04/2026,5.5
+55443322,Zinedine Zidane,MET-003,electricity,14/04/2026,15.5
+55443322,Zinedine Zidane,MET-003,gas,14/04/2026,8.2
+99887766,Karim Bazzouri,MET-004,electricity,14/04/2026,11.5
+99887766,Karim Bazzouri,MET-004,gas,14/04/2026,5.2
